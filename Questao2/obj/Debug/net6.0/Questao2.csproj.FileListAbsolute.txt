@@ -1,0 +1,17 @@
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Questao2.exe
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Questao2.deps.json
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Questao2.runtimeconfig.json
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Questao2.dll
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\ref\Questao2.dll
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Questao2.pdb
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.csproj.AssemblyReference.cache
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.AssemblyInfoInputs.cache
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.AssemblyInfo.cs
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.csproj.CoreCompileInputs.cache
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.csproj.CopyComplete
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.dll
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\ref\Questao2.dll
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.pdb
+C:\Users\Jeniffer\Downloads\Teste-Desenvolvedor\Questao2\obj\Debug\net6.0\Questao2.genruntimeconfig.cache
